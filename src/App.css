@@ -1,0 +1,118 @@
+.app {
+  max-width: 450px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1 {
+  color: #4f46e5;
+  font-size: 36px;
+}
+
+h2 {
+  font-size: 22px;
+}
+
+p {
+  color: #64748b;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.opciones {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+button:hover {
+  filter: brightness(0.9);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.progreso {
+  margin: 20px 0;
+}
+
+.progreso-texto {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.progreso-fondo {
+  width: 100%;
+  height: 10px;
+  background-color: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progreso-relleno {
+  height: 100%;
+  background-color: #4f46e5;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.boton-secundario {
+  background-color: white;
+  color: #4f46e5;
+  border: 1px solid #4f46e5;
+}
+
+.tarjeta-resultado {
+  background-color: white;
+  padding: 24px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.tarjeta-resultado h2 {
+  font-size: 48px;
+  color: #4f46e5;
+}
+
+.tarjeta-resultado h3 {
+  color: #16a34a;
+}
+
+.tarjeta-estadistica{
+  background-color: #f4f6fb;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+}
+
+.tarjeta-estadistica p{
+  margin: 0;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.tarjeta-estadistica h2{
+  margin: 10px 0 0;
+  font-size: 32px;
+  color: #4f46e5;
+}
+
+.estadisticas{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 20px 0;
+}

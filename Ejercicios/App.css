@@ -1,0 +1,42 @@
+.app{
+  max-width: 450px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.opciones {
+  display : flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+h1{
+  color: #4f46e5;
+  font-size: 36px;
+}
+
+h2 {
+  font-size: 22px;
+}
+
+p{
+  color: #64748b;
+}
+
+button{
+  width: 100%;
+  padding: 16px;
+  background-color: #4f4626;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+button:hover {
+  filter: brightness(0.9)
+}
+
+button:active {
+  transform: scale(0.98);
+}
