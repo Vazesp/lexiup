@@ -116,3 +116,203 @@ button:active {
   gap: 12px;
   margin: 20px 0;
 }
+
+
+/* =========================
+   FILTROS DEL DICCIONARIO
+   ========================= */
+
+.filtros {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px;
+  background-color: white;
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+
+.filtros label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.filtros input,
+.filtros select {
+  width: 100%;
+  padding: 12px;
+  font-family: inherit;
+  font-size: 16px;
+  color: #172033;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+}
+
+.filtros input:focus,
+.filtros select:focus {
+  outline: 2px solid #4f46e5;
+  border-color: #4f46e5;
+}
+
+/* =========================
+   LISTADO DE PALABRAS
+   ========================= */
+
+.lista-palabras {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+/* =========================
+   TARJETA DE VOCABULARIO
+   ========================= */
+
+.tarjeta-palabra {
+  background-color: white;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.palabra-cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.palabra-cabecera h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.etiqueta-nivel {
+  background-color: #eef2ff;
+  color: #4f46e5;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+.tipo-palabra {
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.tarjeta-palabra h3 {
+  color: #4f46e5;
+  font-size: 20px;
+}
+
+.etiqueta-categoria {
+  display: inline-block;
+  background-color: #f1f5f9;
+  color: #475569;
+  padding: 6px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+.ejemplo-palabra {
+  margin-top: 16px;
+  padding: 12px;
+  background-color: #f8fafc;
+  border-radius: 8px;
+}
+
+.ejemplo-palabra p {
+  margin: 0 0 8px;
+  font-style: italic;
+  color: #334155;
+}
+
+.ejemplo-palabra small {
+  color: #64748b;
+}
+
+/* TEST ADAPTATIVO */
+.ejemplo-test {
+  background-color: white;
+  padding: 16px;
+  border-radius: 12px;
+  margin: 20px 0;
+  border-left: 4px solid #4f46e5;
+}
+
+.ejemplo-test p{
+  margin: 0;
+  font-style: italic;
+  color: #334155;
+}
+
+/*RESULTADO DEL NIVEL*/
+
+.tarjeta-nivel{
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+  padding: 24px;
+  border-radius: 20px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.tarjeta-nivel h2{
+  color: white;
+  font-size: 56px;
+  margin: 12px 0;
+}
+
+.tarjeta-nivel p{
+  color: #e0e7ff;
+  margin: 8px 0;
+}
+
+.resultados-niveles {
+  background-color: white;
+  padding: 18px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+
+.resultado-nivel {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.superado {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.no-superado {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.nivel-inicio {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  padding: 24px;
+  border-radius: 16px;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.nivel-inicio p {
+  color: #e0e7ff;
+  margin: 0;
+}
+
+.nivel-inicio h2 {
+  color: white;
+  font-size: 40px;
+  margin: 12px 0 0;
+}

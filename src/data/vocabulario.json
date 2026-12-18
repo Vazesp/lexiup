@@ -1,0 +1,223 @@
+
+[
+  {
+    "id": "house-01",
+    "palabra": "House",
+    "traduccion": "Casa",
+    "nivel": "A1",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Sustantivo",
+    "ejemplo": "I live in a small house.",
+    "ejemploTraduccion": "Vivo en una casa pequeña."
+  },
+  {
+    "id": "appointment-01",
+    "palabra": "Appointment",
+    "traduccion": "Cita",
+    "nivel": "A2",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Sustantivo",
+    "ejemplo": "I have an appointment tomorrow.",
+    "ejemploTraduccion": "Tengo una cita mañana."
+  },
+  {
+    "id": "deadline-01",
+    "palabra": "Deadline",
+    "traduccion": "Fecha límite",
+    "nivel": "B2",
+    "categoria": "Inglés profesional",
+    "tipo": "Sustantivo",
+    "ejemplo": "We must meet the project deadline.",
+    "ejemploTraduccion": "Debemos cumplir la fecha límite del proyecto."
+  },
+  {
+    "id": "actuator-01",
+    "palabra": "Actuator",
+    "traduccion": "Actuador",
+    "nivel": "B2",
+    "categoria": "Ingeniería y robótica",
+    "tipo": "Sustantivo",
+    "ejemplo": "The pneumatic actuator moves the gripper.",
+    "ejemploTraduccion": "El actuador neumático mueve la pinza."
+  },
+  {
+    "id": "troubleshoot-01",
+    "palabra": "Troubleshoot",
+    "traduccion": "Diagnosticar y resolver problemas",
+    "nivel": "B2",
+    "categoria": "Ingeniería y robótica",
+    "tipo": "Verbo",
+    "ejemplo": "We need to troubleshoot the PLC.",
+    "ejemploTraduccion": "Necesitamos diagnosticar y resolver los problemas del PLC."
+  },
+  {
+    "id": "give-up-01",
+    "palabra": "Give up",
+    "traduccion": "Rendirse",
+    "nivel": "B1",
+    "categoria": "Phrasal verbs",
+    "tipo": "Phrasal verb",
+    "ejemplo": "Never give up on your goals.",
+    "ejemploTraduccion": "Nunca renuncies a tus objetivos."
+  },
+  {
+    "id": "break-down-01",
+    "palabra": "Break down",
+    "traduccion": "Averiarse",
+    "nivel": "B1",
+    "categoria": "Phrasal verbs",
+    "tipo": "Phrasal verb",
+    "ejemplo": "Machines can break down unexpectedly.",
+    "ejemploTraduccion": "Las máquinas pueden averiarse inesperadamente."
+  },
+  {
+    "id": "once-blue-moon-01",
+    "palabra": "Once in a blue moon",
+    "traduccion": "Muy de vez en cuando",
+    "nivel": "B2",
+    "categoria": "Expresiones idiomáticas",
+    "tipo": "Expresión idiomática",
+    "ejemplo": "I eat fast food once in a blue moon.",
+    "ejemploTraduccion": "Como comida rápida muy de vez en cuando."
+  },
+  {
+    "id": "boarding-pass-01",
+    "palabra": "Boarding pass",
+    "traduccion": "Tarjeta de embarque",
+    "nivel": "A2",
+    "categoria": "Viajes",
+    "tipo": "Sustantivo",
+    "ejemplo": "Please show your boarding pass.",
+    "ejemploTraduccion": "Por favor, muestra tu tarjeta de embarque."
+  },
+  {
+    "id": "findings-01",
+    "palabra": "Findings",
+    "traduccion": "Hallazgos",
+    "nivel": "B2",
+    "categoria": "Inglés académico",
+    "tipo": "Sustantivo",
+    "ejemplo": "The findings support our hypothesis.",
+    "ejemploTraduccion": "Los hallazgos respaldan nuestra hipótesis."
+  },
+  {
+    "id": "strengths-01",
+    "palabra": "Strengths",
+    "traduccion": "Puntos fuertes",
+    "nivel": "B1",
+    "categoria": "Entrevistas de trabajo",
+    "tipo": "Sustantivo",
+    "ejemplo": "What are your main strengths?",
+    "ejemploTraduccion": "¿Cuáles son tus principales puntos fuertes?"
+  },
+  {
+    "id": "scrutinize-01",
+    "palabra": "Scrutinize",
+    "traduccion": "Examinar minuciosamente",
+    "nivel": "C1",
+    "categoria": "Vocabulario avanzado",
+    "tipo": "Verbo",
+    "ejemplo": "Engineers must scrutinize the experimental results.",
+    "ejemploTraduccion": "Los ingenieros deben examinar minuciosamente los resultados experimentales."
+  },
+  {
+    "id": "intransigent-01",
+    "palabra": "Intransigent",
+    "traduccion": "Intransigente",
+    "nivel": "C2",
+    "categoria": "Vocabulario avanzado",
+    "tipo": "Adjetivo",
+    "ejemplo": "He remained intransigent during the negotiations.",
+    "ejemploTraduccion": "Se mantuvo intransigente durante las negociaciones."
+  },
+  {
+    "id": "salary_01",
+    "palabra": "salary",
+    "traduccion": "salario",
+    "nivel": "A2",
+    "categoria": "Entrevistas de trabajo",
+    "tipo": "Sustantivo",
+    "ejemplo": "Which was your old salary?",
+    "ejemploTraduccion": "¿Cuánto era tu anterior salario?"
+  },
+  {
+    "id": "piece_of_cake_01",
+    "palabra": "piece of cake",
+    "traduccion": "pan comido / muy fácil",
+    "nivel": "B1",
+    "categoria": "Expresiones idiomáticas",
+    "tipo": "Modismo",
+    "ejemplo": "The English exam was a piece of cake.",
+    "ejemploTraduccion": "El examen de inglés fue pan comido."
+  },
+  {
+    "id": "actuator_01",
+    "palabra": "actuator",
+    "traduccion": "actuador",
+    "nivel": "C1",
+    "categoria": "Ingeniería y robótica",
+    "tipo": "Sustantivo",
+    "ejemplo": "The robotic arm uses electric actuators to move precisely.",
+    "ejemploTraduccion": "El brazo robótico utiliza actuadores eléctricos para moverse con precisión."
+  },
+  {
+    "id": "furthermore_01",
+    "palabra": "furthermore",
+    "traduccion": "además / es más",
+    "nivel": "B2",
+    "categoria": "Inglés académico",
+    "tipo": "Adverbio",
+    "ejemplo": "Furthermore, the data supports our initial hypothesis.",
+    "ejemploTraduccion": "Además, los datos respaldan nuestra hipótesis inicial."
+  },
+  {
+    "id": "grocery_01",
+    "palabra": "grocery",
+    "traduccion": "comestibles / compra del supermercado",
+    "nivel": "A2",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Sustantivo",
+    "ejemplo": "I need to stop by the grocery store on my way home.",
+    "ejemploTraduccion": "Tengo que pasar por el supermercado de camino a casa."
+  },
+  {
+    "id": "deadline_01",
+    "palabra": "deadline",
+    "traduccion": "fecha límite / plazo de entrega",
+    "nivel": "B1",
+    "categoria": "Inglés profesional",
+    "tipo": "Sustantivo",
+    "ejemplo": "We have to submit the final report before Friday's deadline.",
+    "ejemploTraduccion": "Tenemos que entregar el informe final antes de la fecha límite del viernes."
+  },
+  {
+    "id": "figure_out_01",
+    "palabra": "figure out",
+    "traduccion": "resolver / entender / descifrar",
+    "nivel": "B1",
+    "categoria": "Phrasal verbs",
+    "tipo": "Phrasal verb",
+    "ejemplo": "I am trying to figure out how this new software works.",
+    "ejemploTraduccion": "Estoy intentando entender cómo funciona este nuevo programa."
+  },
+  {
+    "id": "boarding_pass_01",
+    "palabra": "boarding pass",
+    "traduccion": "tarjeta de embarque",
+    "nivel": "A2",
+    "categoria": "Viajes",
+    "tipo": "Sustantivo",
+    "ejemplo": "Please have your passport and boarding pass ready at the gate.",
+    "ejemploTraduccion": "Por favor, tenga listo su pasaporte y tarjeta de embarque en la puerta."
+  },
+  {
+    "id": "ubiquitous_01",
+    "palabra": "ubiquitous",
+    "traduccion": "ubicuo / omnipresente",
+    "nivel": "C2",
+    "categoria": "Vocabulario avanzado",
+    "tipo": "Adjetivo",
+    "ejemplo": "Smartphones have become ubiquitous in modern society.",
+    "ejemploTraduccion": "Los teléfonos inteligentes se han vuelto omnipresentes en la sociedad moderna."
+  } 
+]

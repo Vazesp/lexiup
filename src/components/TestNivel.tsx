@@ -1,8 +1,8 @@
-import type { Pregunta } from "../types"
+import type { PreguntaNivel } from "../types"
 import BarraProgreso from "./BarraProgreso"
 
 interface TestNivelProps {
-    preguntas : Pregunta[]
+    preguntas : PreguntaNivel[]
     indice: number
     onResponder: (respuesta: string) => void
     onSalir: () => void
@@ -26,9 +26,13 @@ function TestNivel({
                 titulo="Progreso del test"
             />
 
-            <p> Pregunta {indice + 1} de {preguntas.length}</p>
+            <p> Pregunta {indice + 1} de {preguntas.length} del bloque</p>
 
             <h2>{preguntaActual.palabra}</h2>
+
+            <div className="ejemplo-test">
+                <p>{preguntaActual.ejemplo}</p>
+            </div>
 
             <p>Seleccion la traducción correcta:</p>
 
@@ -43,11 +47,20 @@ function TestNivel({
                 ))}
 
                 <button
+                    className="boton-terciario"
+                    onClick={() => onResponder("No lo sé")}
+                >
+                    No lo sé
+                </button>
+
+                <button
                     className="boton-secundario"
                     onClick={onSalir}
                 >
                     Abandonar test
                 </button>
+                
+                
             </div>
         </div>
     )

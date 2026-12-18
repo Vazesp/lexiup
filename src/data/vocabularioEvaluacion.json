@@ -1,0 +1,372 @@
+[
+  {
+    "id": "nivel-chair-01",
+    "palabra": "Chair",
+    "traduccion": "Silla",
+    "nivel": "A1",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Sustantivo",
+    "ejemplo": "Please sit on the chair.",
+    "ejemploTraduccion": "Por favor, siéntate en la silla."
+  },
+  {
+    "id": "nivel-window-01",
+    "palabra": "Window",
+    "traduccion": "Ventana",
+    "nivel": "A1",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Sustantivo",
+    "ejemplo": "Open the window, please.",
+    "ejemploTraduccion": "Abre la ventana, por favor."
+  },
+  {
+    "id": "nivel-drink-01",
+    "palabra": "Drink",
+    "traduccion": "Beber",
+    "nivel": "A1",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Verbo",
+    "ejemplo": "I drink water every morning.",
+    "ejemploTraduccion": "Bebo agua todas las mañanas."
+  },
+  {
+    "id": "nivel-buy-01",
+    "palabra": "Buy",
+    "traduccion": "Comprar",
+    "nivel": "A1",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Verbo",
+    "ejemplo": "I want to buy some bread.",
+    "ejemploTraduccion": "Quiero comprar un poco de pan."
+  },
+  {
+    "id": "nivel-cold-01",
+    "palabra": "Cold",
+    "traduccion": "Frío",
+    "nivel": "A1",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Adjetivo",
+    "ejemplo": "The water is cold.",
+    "ejemploTraduccion": "El agua está fría."
+  },
+  {
+    "id": "nivel-happy-01",
+    "palabra": "Happy",
+    "traduccion": "Feliz",
+    "nivel": "A1",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Adjetivo",
+    "ejemplo": "She is happy today.",
+    "ejemploTraduccion": "Ella está feliz hoy."
+  },
+  {
+    "id": "nivel-neighbour-01",
+    "palabra": "Neighbour",
+    "traduccion": "Vecino",
+    "nivel": "A2",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Sustantivo",
+    "ejemplo": "My neighbour has a dog.",
+    "ejemploTraduccion": "Mi vecino tiene un perro."
+  },
+  {
+    "id": "nivel-journey-01",
+    "palabra": "Journey",
+    "traduccion": "Trayecto",
+    "nivel": "A2",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Sustantivo",
+    "ejemplo": "The journey took two hours.",
+    "ejemploTraduccion": "El trayecto duró dos horas."
+  },
+  {
+    "id": "nivel-borrow-01",
+    "palabra": "Borrow",
+    "traduccion": "Pedir prestado",
+    "nivel": "A2",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Verbo",
+    "ejemplo": "Can I borrow your pen?",
+    "ejemploTraduccion": "¿Puedo pedirte prestado el bolígrafo?"
+  },
+  {
+    "id": "nivel-lend-01",
+    "palabra": "Lend",
+    "traduccion": "Prestar",
+    "nivel": "A2",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Verbo",
+    "ejemplo": "Can you lend me your pen?",
+    "ejemploTraduccion": "¿Puedes prestarme el bolígrafo?"
+  },
+  {
+    "id": "nivel-crowded-01",
+    "palabra": "Crowded",
+    "traduccion": "Abarrotado",
+    "nivel": "A2",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Adjetivo",
+    "ejemplo": "The bus was crowded.",
+    "ejemploTraduccion": "El autobús estaba abarrotado."
+  },
+  {
+    "id": "nivel-empty-01",
+    "palabra": "Empty",
+    "traduccion": "Vacío",
+    "nivel": "A2",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Adjetivo",
+    "ejemplo": "The bottle is empty.",
+    "ejemploTraduccion": "La botella está vacía."
+  },
+  {
+    "id": "nivel-advice-01",
+    "palabra": "Advice",
+    "traduccion": "Consejo",
+    "nivel": "B1",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Sustantivo",
+    "ejemplo": "Thank you for your advice.",
+    "ejemploTraduccion": "Gracias por tu consejo."
+  },
+  {
+    "id": "nivel-behaviour-01",
+    "palabra": "Behaviour",
+    "traduccion": "Comportamiento",
+    "nivel": "B1",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Sustantivo",
+    "ejemplo": "His behaviour surprised us.",
+    "ejemploTraduccion": "Su comportamiento nos sorprendió."
+  },
+  {
+    "id": "nivel-avoid-01",
+    "palabra": "Avoid",
+    "traduccion": "Evitar",
+    "nivel": "B1",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Verbo",
+    "ejemplo": "Try to avoid this road at night.",
+    "ejemploTraduccion": "Intenta evitar esta carretera por la noche."
+  },
+  {
+    "id": "nivel-manage-01",
+    "palabra": "Manage",
+    "traduccion": "Lograr",
+    "nivel": "B1",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Verbo",
+    "ejemplo": "I managed to finish on time.",
+    "ejemploTraduccion": "Logré terminar a tiempo."
+  },
+  {
+    "id": "nivel-reliable-01",
+    "palabra": "Reliable",
+    "traduccion": "Fiable",
+    "nivel": "B1",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Adjetivo",
+    "ejemplo": "We need a reliable car.",
+    "ejemploTraduccion": "Necesitamos un coche fiable."
+  },
+  {
+    "id": "nivel-aware-01",
+    "palabra": "Aware",
+    "traduccion": "Consciente",
+    "nivel": "B1",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Adjetivo",
+    "ejemplo": "She is aware of the risks.",
+    "ejemploTraduccion": "Ella es consciente de los riesgos."
+  },
+  {
+    "id": "nivel-drawback-01",
+    "palabra": "Drawback",
+    "traduccion": "Inconveniente",
+    "nivel": "B2",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Sustantivo",
+    "ejemplo": "The main drawback is the price.",
+    "ejemploTraduccion": "El principal inconveniente es el precio."
+  },
+  {
+    "id": "nivel-shortage-01",
+    "palabra": "Shortage",
+    "traduccion": "Escasez",
+    "nivel": "B2",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Sustantivo",
+    "ejemplo": "There is a shortage of clean water.",
+    "ejemploTraduccion": "Hay escasez de agua potable."
+  },
+  {
+    "id": "nivel-acknowledge-01",
+    "palabra": "Acknowledge",
+    "traduccion": "Reconocer",
+    "nivel": "B2",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Verbo",
+    "ejemplo": "He acknowledged his mistake.",
+    "ejemploTraduccion": "Reconoció su error."
+  },
+  {
+    "id": "nivel-overcome-01",
+    "palabra": "Overcome",
+    "traduccion": "Superar",
+    "nivel": "B2",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Verbo",
+    "ejemplo": "She overcame her fear of flying.",
+    "ejemploTraduccion": "Superó su miedo a volar."
+  },
+  {
+    "id": "nivel-reluctant-01",
+    "palabra": "Reluctant",
+    "traduccion": "Reacio",
+    "nivel": "B2",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Adjetivo",
+    "ejemplo": "He was reluctant to speak.",
+    "ejemploTraduccion": "Se mostraba reacio a hablar."
+  },
+  {
+    "id": "nivel-widespread-01",
+    "palabra": "Widespread",
+    "traduccion": "Generalizado",
+    "nivel": "B2",
+    "categoria": "Inglés cotidiano",
+    "tipo": "Adjetivo",
+    "ejemplo": "There is widespread concern.",
+    "ejemploTraduccion": "Existe una preocupación generalizada."
+  },
+  {
+    "id": "nivel-insight-01",
+    "palabra": "Insight",
+    "traduccion": "Comprensión profunda",
+    "nivel": "C1",
+    "categoria": "Vocabulario avanzado",
+    "tipo": "Sustantivo",
+    "ejemplo": "The book offers insight into human behaviour.",
+    "ejemploTraduccion": "El libro ofrece una comprensión profunda del comportamiento humano."
+  },
+  {
+    "id": "nivel-grievance-01",
+    "palabra": "Grievance",
+    "traduccion": "Queja formal",
+    "nivel": "C1",
+    "categoria": "Vocabulario avanzado",
+    "tipo": "Sustantivo",
+    "ejemplo": "The worker raised a grievance.",
+    "ejemploTraduccion": "El trabajador presentó una queja formal."
+  },
+  {
+    "id": "nivel-undermine-01",
+    "palabra": "Undermine",
+    "traduccion": "Socavar",
+    "nivel": "C1",
+    "categoria": "Vocabulario avanzado",
+    "tipo": "Verbo",
+    "ejemplo": "The rumour could undermine public trust.",
+    "ejemploTraduccion": "El rumor podría socavar la confianza pública."
+  },
+  {
+    "id": "nivel-convey-01",
+    "palabra": "Convey",
+    "traduccion": "Transmitir",
+    "nivel": "C1",
+    "categoria": "Vocabulario avanzado",
+    "tipo": "Verbo",
+    "ejemplo": "Her words conveyed a sense of urgency.",
+    "ejemploTraduccion": "Sus palabras transmitieron una sensación de urgencia."
+  },
+  {
+    "id": "nivel-compelling-01",
+    "palabra": "Compelling",
+    "traduccion": "Convincente",
+    "nivel": "C1",
+    "categoria": "Vocabulario avanzado",
+    "tipo": "Adjetivo",
+    "ejemplo": "She made a compelling argument.",
+    "ejemploTraduccion": "Presentó un argumento convincente."
+  },
+  {
+    "id": "nivel-elusive-01",
+    "palabra": "Elusive",
+    "traduccion": "Difícil de encontrar o alcanzar",
+    "nivel": "C1",
+    "categoria": "Vocabulario avanzado",
+    "tipo": "Adjetivo",
+    "ejemplo": "A solution remained elusive.",
+    "ejemploTraduccion": "Seguía siendo difícil encontrar una solución."
+  },
+  {
+    "id": "nivel-foible-01",
+    "palabra": "Foible",
+    "traduccion": "Pequeño defecto de carácter",
+    "nivel": "C2",
+    "categoria": "Vocabulario avanzado",
+    "tipo": "Sustantivo",
+    "ejemplo": "Impatience is his one foible.",
+    "ejemploTraduccion": "La impaciencia es su único pequeño defecto de carácter."
+  },
+  {
+    "id": "nivel-impasse-01",
+    "palabra": "Impasse",
+    "traduccion": "Punto muerto",
+    "nivel": "C2",
+    "categoria": "Vocabulario avanzado",
+    "tipo": "Sustantivo",
+    "ejemplo": "The negotiations reached an impasse.",
+    "ejemploTraduccion": "Las negociaciones llegaron a un punto muerto."
+  },
+  {
+    "id": "nivel-relinquish-01",
+    "palabra": "Relinquish",
+    "traduccion": "Ceder",
+    "nivel": "C2",
+    "categoria": "Vocabulario avanzado",
+    "tipo": "Verbo",
+    "ejemplo": "He agreed to relinquish control.",
+    "ejemploTraduccion": "Aceptó ceder el control."
+  },
+  {
+    "id": "nivel-obfuscate-01",
+    "palabra": "Obfuscate",
+    "traduccion": "Oscurecer deliberadamente",
+    "nivel": "C2",
+    "categoria": "Vocabulario avanzado",
+    "tipo": "Verbo",
+    "ejemplo": "The report seems designed to obfuscate the facts.",
+    "ejemploTraduccion": "El informe parece concebido para oscurecer deliberadamente los hechos."
+  },
+  {
+    "id": "nivel-perfunctory-01",
+    "palabra": "Perfunctory",
+    "traduccion": "Hecho sin esmero",
+    "nivel": "C2",
+    "categoria": "Vocabulario avanzado",
+    "tipo": "Adjetivo",
+    "ejemplo": "He gave the report a perfunctory glance.",
+    "ejemploTraduccion": "Echó al informe una ojeada superficial y sin esmero."
+  },
+  {
+    "id": "nivel-inexorable-01",
+    "palabra": "Inexorable",
+    "traduccion": "Implacable",
+    "nivel": "C2",
+    "categoria": "Vocabulario avanzado",
+    "tipo": "Adjetivo",
+    "ejemplo": "They watched the inexorable rise in prices.",
+    "ejemploTraduccion": "Observaron la subida implacable de los precios."
+  },
+  {
+    "id": "nivel-felloutwith-01",
+    "palabra": "fell out with",
+    "traduccion": "parar de ser amigable",
+    "nivel": "B2",
+    "categoria": "Phrasal verbs",
+    "tipo": "Phrasal verb",
+    "ejemplo": "Even Joe, the cleaner, fell out with her. Amy said he always left her desk untidy",
+    "ejemploTraduccion": "Incluso Joe, el limpiador, dejó de ser amigable con ella. Amy siempre dice que él deja el escritorio sucio."
+  }
+]

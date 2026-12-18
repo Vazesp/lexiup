@@ -1,8 +1,14 @@
 import TarjetaEstadistica from "./TarjetaEstadistica"
+import { niveles } from "../types"
+import type { Nivel, RespuestaNivel } from "../types"
+import { calcularPorcentaje } from "../utils/testnivel"
+import { MIN_ACIERTOS } from "../utils/testnivel"
 
 interface ResultadoProps {
     aciertos: number
     total: number
+    nivelEstimado : Nivel | null
+    respuestas: RespuestaNivel[]
     onRepetir : () => void
     onVolver : () => void
 }
@@ -10,18 +16,37 @@ interface ResultadoProps {
 function Resultado({
     aciertos,
     total,
+    nivelEstimado,
+    respuestas,
     onRepetir,
-    onVolver
+    onVolver,
+    
 }: ResultadoProps){
     const incorrectas = total-aciertos
-    const porcentaje = Math.round(aciertos/total *100)
+    const porcentaje = calcularPorcentaje(aciertos, total)
+
+    const resultadosPorNivel = niveles.map(nivel => {
+        const respuestasNivel = respuestas.filter(
+            r => r.nivel === nivel
+        )
+
+        const aciertosNivel = respuestasNivel.filter(
+            r => r.acierto
+        ).length
+
+        return {
+            nivel: nivel,
+            aciertos: aciertosNivel,
+            total: respuestasNivel.length
+        }
+    }).filter(r => r.total > 0)
 
     return(
         <div className="app">
             <h1>Test finalizado</h1>
 
             <div className="tarjeta_resultado">
-                <h2>{porcentaje}%</h2>
+                <h2>{Math.round(porcentaje)}%</h2>
 
                 <div className="estadisticas">
                     <TarjetaEstadistica
@@ -37,6 +62,47 @@ function Resultado({
                 {aciertos == total && (
                     <h3>¡Enhorabuena! Resultado perfecto.</h3>
                 )}
+            </div>
+
+            <div className="tarjeta-nivel">
+                <p>Nivel de vocabulario estimado</p>
+
+                <h2>{nivelEstimado ?? "Sin determinar"}</h2>
+
+                <p>
+                    {nivelEstimado
+                        ? "Tu aprendizaje se adaptará a tus conocimientos"
+                        : "Todavía no has demostrado un nivel A1 en este test"
+                    }
+                </p>
+            </div>
+
+            <div className="resultados-niveles">
+                    <h2>Resultados por nivel</h2>
+
+                    {resultadosPorNivel.map(resultado => (
+                        <div 
+                            className="resultado-nivel"
+                            key = {resultado.nivel}
+                        >
+                            <strong>{resultado.nivel}</strong>
+
+                            <span>
+                                {resultado.aciertos}/{resultado.total}
+                            </span>
+
+                            <span className={
+                                resultado.aciertos >= MIN_ACIERTOS
+                                ? "superado"
+                                : "no-superado"
+                            }>
+                                {resultado.aciertos >= MIN_ACIERTOS
+                                    ? "Superado"
+                                    : "No superado"
+                                }
+                            </span>
+                        </div>
+                    ))}
             </div>
 
             <div className="opciones">

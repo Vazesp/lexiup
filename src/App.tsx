@@ -1,78 +1,102 @@
+
 import { useState } from 'react'
 
 import Inicio from './components/Inicio'
 import TestNivel from './components/TestNivel'
 import Resultado from './components/Resultado'
-import Boton from './components/Boton'
+import Diccionario from './components/Diccionario'
 
-import { preguntas } from './data/preguntas'
-import type { Pantalla } from './types'
+import { crearTest, registrarRespuesta } from './utils/testnivel'
+
+import type { Pantalla, EstadoTest } from './types'
 
 import './App.css'
 
 function App() {
 
-  // Configuración
   const objetivoDiario = 15
 
-  // Estados
-  const [pantalla, setPantalla] = useState<Pantalla>('inicio')
-  const [indice, setIndice] = useState(0)
-  const [aciertos, setAciertos] = useState(0)
+  const [pantalla, setPantalla] =
+    useState<Pantalla>('inicio')
 
-  // Iniciar test
+  const [test, setTest] =
+    useState<EstadoTest | null>(null)
+
   function comenzarTest() {
-    setIndice(0)
-    setAciertos(0)
+    setTest(crearTest())
     setPantalla('test')
   }
 
-  // Gestionar respuesta
   function responder(respuesta: string) {
 
-    if (respuesta === preguntas[indice].correcta) {
-      setAciertos(anterior => anterior + 1)
-    }
+    if(!test) return
+    const nuevoEstado = registrarRespuesta(
+      test,
+      respuesta
+    )
 
-    if (indice + 1 < preguntas.length) {
-      setIndice(anterior => anterior + 1)
-    } else {
-      setPantalla('resultado')
+    setTest(nuevoEstado)
+
+    if(nuevoEstado.resultado){
+      setPantalla("resultado")
     }
   }
 
-  // Regresar al inicio
   function volverInicio() {
     setPantalla('inicio')
   }
 
-  // Selección de pantalla
+  function abrirDiccionario() {
+    setPantalla('diccionario')
+  }
+
   switch (pantalla) {
 
     case 'inicio':
       return (
         <Inicio
           objetivoDiario={objetivoDiario}
+          nivelEstimado = {test?.resultado?.nivelEstimado ?? null}
           onComenzarTest={comenzarTest}
+          onAbrirDiccionario={abrirDiccionario}
         />
       )
 
     case 'test':
+
+      if(!test){
+        return <p>No hay ningún test activo</p>
+      }
+
       return (
         <TestNivel
-          preguntas={preguntas}
-          indice={indice}
+          preguntas={test.preguntas}
+          indice={test.indice}
           onResponder={responder}
           onSalir={volverInicio}
         />
       )
 
     case 'resultado':
+
+      if(!test?.resultado){
+        return <p>No hay resultados disponibles</p>
+      }  
+
       return (
         <Resultado
-          aciertos={aciertos}
-          total={preguntas.length}
+          aciertos={test.resultado.aciertos}
+          total={test.resultado.total}
+          nivelEstimado={test.resultado.nivelEstimado}
+          respuestas = {test.respuestas}
           onRepetir={comenzarTest}
+          onVolver={volverInicio}
+        />
+      )
+
+    case 'diccionario':
+      return (
+        <Diccionario
           onVolver={volverInicio}
         />
       )
