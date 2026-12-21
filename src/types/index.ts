@@ -4,7 +4,7 @@ export interface Pregunta{
     correcta: string
 }
 
-export type Pantalla = | "inicio" | "test" | "resultado" | "diccionario"
+export type Pantalla = | "inicio" | "test" | "resultado" | "diccionario" | 'sesion' | 'resultado-sesion'
 
 export const niveles = ["A1", "A2", "B1", "B2", "C1", "C2"] as const
 
@@ -71,4 +71,20 @@ export interface EstadoTest {
     indice: number
     respuestas: RespuestaNivel[]
     resultado: ResultadoNivel | null
+}
+
+export type TipoEjercicio = "opcion-multiple" | "escritura"
+
+export interface Ejercicio {
+    palabraId : string
+    tipo: TipoEjercicio
+    palabra: string
+    traduccion: string
+    ejemplo: string
+    opciones: string[]
+}
+
+export interface ResultadoSesion {
+    respondidas: number
+    aciertos: number
 }

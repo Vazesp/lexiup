@@ -316,3 +316,35 @@ button:active {
   font-size: 40px;
   margin: 12px 0 0;
 }
+
+.sesion-resultado {
+  margin: 20px 0;
+  padding: 18px;
+  background-color: white;
+  border-radius: 12px;
+}
+
+.sesion-resultado h3 {
+  color: #4f46e5;
+}
+
+.app form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.app input {
+  width: 100%;
+  padding: 12px;
+  font: inherit;
+  font-size: 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

@@ -5,12 +5,18 @@ import Inicio from './components/Inicio'
 import TestNivel from './components/TestNivel'
 import Resultado from './components/Resultado'
 import Diccionario from './components/Diccionario'
+import Sesion from './components/Sesion'
+import ResultadoSesion from './components/ResultadoSesion'
+
+import { crearSesion } from './utils/sesion'
 
 import { crearTest, registrarRespuesta } from './utils/testnivel'
 
-import type { Pantalla, EstadoTest } from './types'
+import type { Pantalla, EstadoTest, Ejercicio, 
+  ResultadoSesion as DatosResultadoSesion } from './types'
 
 import './App.css'
+
 
 function App() {
 
@@ -21,6 +27,10 @@ function App() {
 
   const [test, setTest] =
     useState<EstadoTest | null>(null)
+
+  const [ejercicios, setEjercicios] = useState<Ejercicio[]>([])
+
+  const [resultadoSesion, setResultadoSesion] = useState<DatosResultadoSesion | null>(null)
 
   function comenzarTest() {
     setTest(crearTest())
@@ -50,6 +60,19 @@ function App() {
     setPantalla('diccionario')
   }
 
+  function comenzarSesion(){
+    const nivel = test?.resultado?.nivelEstimado ?? null
+
+    setEjercicios(crearSesion(nivel))
+    setResultadoSesion(null)
+    setPantalla('sesion')
+  }
+
+  function terminarSesion(resultado: DatosResultadoSesion){
+    setResultadoSesion(resultado)
+    setPantalla('resultado-sesion')
+  }
+
   switch (pantalla) {
 
     case 'inicio':
@@ -59,6 +82,7 @@ function App() {
           nivelEstimado = {test?.resultado?.nivelEstimado ?? null}
           onComenzarTest={comenzarTest}
           onAbrirDiccionario={abrirDiccionario}
+          onComenzarSesion={comenzarSesion}
         />
       )
 
@@ -97,6 +121,26 @@ function App() {
     case 'diccionario':
       return (
         <Diccionario
+          onVolver={volverInicio}
+        />
+      )
+    
+    case 'sesion':
+      return (
+        <Sesion
+          ejercicios={ejercicios}
+          onTerminar={terminarSesion}
+          onSalir={volverInicio}
+        />
+      )
+    
+    case 'resultado-sesion':
+      if(!resultadoSesion){
+        return <p>No hay resultados de la sesión</p>
+      }
+      return(
+        <ResultadoSesion
+          resultado={resultadoSesion}
           onVolver={volverInicio}
         />
       )

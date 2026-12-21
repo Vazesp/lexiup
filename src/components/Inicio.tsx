@@ -7,13 +7,15 @@ interface InicioProps {
   nivelEstimado: Nivel | null
   onComenzarTest: () => void
   onAbrirDiccionario: () => void
+  onComenzarSesion: () => void
 }
 
 function Inicio({
   objetivoDiario,
   nivelEstimado,
   onComenzarTest,
-  onAbrirDiccionario
+  onAbrirDiccionario,
+  onComenzarSesion
 }: InicioProps) {
 
   return (
@@ -42,6 +44,11 @@ function Inicio({
               : "Comenzar test de nivel"
           }
           onClick={onComenzarTest}
+        />
+
+        <Boton
+          texto='Comenzar sesión'
+          onClick={onComenzarSesion}
         />
 
         <Boton
